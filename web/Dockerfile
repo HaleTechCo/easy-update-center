@@ -5,7 +5,7 @@
 
 # Pinned by digest, so a build starts from a known image; Dependabot proposes the new digest when the
 # tag moves (docs/reference/dependencies.md#pinning-policy).
-FROM httpd:2.4@sha256:c842ac797bd1fe8b3cd26d002ac9d948aa2814097544600600b35aef42e6785a AS root
+FROM httpd:2.4@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959 AS root
 # pipefail: a failure anywhere in a pipe below fails the build.
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 # Every package is brought up to the archive's newest version, so a release ships the fixes its base
