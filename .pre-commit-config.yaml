@@ -90,7 +90,7 @@ repos:
             args: ['-i', '4', '-sr', '-ci', '-bn', '-w']
     # Severity and enabled checks come from .shellcheckrc; --color has no rc equivalent.
     - repo: https://github.com/shellcheck-py/shellcheck-py
-      rev: 745eface02aef23e168a8afb6b5737818efbea95 # frozen: v0.11.0.1
+      rev: 8dc88d495a00d8777322d609d3bbeb32fe16bfda # frozen: v0.12.0.1
       hooks:
           - id: shellcheck
             args: ['--color=always']
@@ -104,7 +104,7 @@ repos:
 
     # ── Python (config in ruff.toml) ────────────────────────────────────────────
     - repo: https://github.com/astral-sh/ruff-pre-commit
-      rev: c0f278f1254ccc8fb09676bcdb8d847e7db493e5 # frozen: v0.17.4
+      rev: 580f4ecf88124e8226fb96231fe92f115d14b339 # frozen: v0.17.8
       hooks:
           - id: ruff-check
             args: ['--fix']
@@ -121,9 +121,9 @@ repos:
       rev: 805f85e558841bf4d852335e036b33d2b26be1cc # frozen: v1.7.12.25
       hooks:
           - id: actionlint
-            additional_dependencies: ['shellcheck-py==0.11.0.1']
+            additional_dependencies: ['shellcheck-py==0.12.0.1']
     - repo: https://github.com/zizmorcore/zizmor-pre-commit
-      rev: 06a39750ec31860bb44f2acf67182c40016cd1e7 # frozen: v1.32.0
+      rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8 # frozen: v1.33.1
       hooks:
           - id: zizmor
 
@@ -131,7 +131,7 @@ repos:
     # hadolint-py installs the checksum-verified hadolint release binary through pip, so no Docker
     # and no unpinned image. Inline `# hadolint ignore=` directives in the Dockerfiles apply.
     - repo: https://github.com/AleksaC/hadolint-py
-      rev: 6e7504451511eaeb62a3e7f14d63b0296cbf86eb # frozen: v2.15.1
+      rev: f20b0ce524894ab7e0a90cbe4ffe6f3b259eb751 # frozen: v2.17.0
       hooks:
           - id: hadolint
 
